@@ -8,7 +8,7 @@ Gérez parcelles, stocks, récoltes, ventes, budgets et équipes sur votre PC et
 
 Les fichiers sont dans l'onglet [Releases](../../releases/latest) :
 
-- **Windows 10 et 11 (64 bits)** : `AgriPilot-Pro-Setup-1.16.0.exe`
+- **Windows 10 et 11 (64 bits)** : `AgriPilot-Pro-Setup-1.16.1.exe`
 - **Android 8 et plus récent** : `AgriPilot-Terrain-1.2.0.apk`
 - **Contrôle des fichiers** : `SHA-256.txt`
 
