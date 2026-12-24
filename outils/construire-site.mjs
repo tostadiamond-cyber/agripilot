@@ -8,7 +8,8 @@ const html = (t) => String(t).replace(/[&<>"]/g, (x) => ({ '&': '&amp;', '<': '&
 if (c.depot && !/^[\w.-]+\/[\w.-]+$/.test(c.depot)) throw new Error('site.json : « depot » doit être de la forme compte/depot')
 const [compte, nom] = c.depot.split('/')
 const base = c.depot ? `https://github.com/${c.depot}` : ''
-const fichier = (f) => (base ? `${base}/releases/latest/download/${f}` : '#telecharger')
+// L'adresse porte le numéro de version : créer une nouvelle version ne casse jamais les boutons déjà en ligne.
+const fichier = (f) => (base ? `${base}/releases/download/v${c.versionPc}/${f}` : '#telecharger')
 const a = c.assistance ?? {}
 const chiffres = String(a.whatsapp ?? '').replace(/\D/g, '')
 if (chiffres && !/^\d{10,15}$/.test(chiffres)) throw new Error('site.json : « whatsapp » doit être complet, indicatif compris (+224…)')

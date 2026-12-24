@@ -4,6 +4,9 @@ name: Contrôle des liens
 on:
   release:
     types: [released]
+  push:
+    branches: [main]
+    paths: [site.json]
   schedule:
     - cron: '0 6 * * 1'
   workflow_dispatch:
@@ -17,10 +20,10 @@ jobs:
       - name: Noms des fichiers de cette version
         run: |
           echo "PC=AgriPilot-Pro-Setup-$(jq -r .versionPc site.json).exe" >> "$GITHUB_ENV"
+          echo "BASE=https://github.com/$GITHUB_REPOSITORY/releases/download/v$(jq -r .versionPc site.json)" >> "$GITHUB_ENV"
           echo "MOBILE=AgriPilot-Terrain-$(jq -r .versionMobile site.json).apk" >> "$GITHUB_ENV"
       - name: Télécharger et comparer
         run: |
-          BASE="https://github.com/$GITHUB_REPOSITORY/releases/latest/download"
           for f in "$PC" "$MOBILE" SHA-256.txt; do
             curl -fsSL --retry 5 --retry-all-errors -o "$f" "$BASE/$f"
           done
@@ -29,6 +32,6 @@ jobs:
           sha256sum -c attendu.txt
       - name: Le site vise bien ces adresses
         run: |
-          grep -qF "$GITHUB_REPOSITORY/releases/latest/download/$PC" docs/index.html
-          grep -qF "$GITHUB_REPOSITORY/releases/latest/download/$MOBILE" docs/index.html
+          grep -qF "$BASE/$PC" docs/index.html
+          grep -qF "$BASE/$MOBILE" docs/index.html
           curl -fsSL "https://${GITHUB_REPOSITORY_OWNER,,}.github.io/${GITHUB_REPOSITORY#*/}/" | grep -q 'AgriPilot Pro'
