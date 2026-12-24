@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Guide d'AgriPilot Pro</title>
+<meta name="claude:search" content="Guide illustré d'AgriPilot Pro, logiciel de gestion agricole : dix-huit chapitres pas à pas, de l'installation à la paie, avec captures d'écran, tableau des droits et aide en cas de problème.">
+<meta name="description" content="Le guide complet d'AgriPilot Pro 1.15.0 : chaque écran expliqué pas à pas, avec des captures.">
+<link rel="icon" href="img/icone.png">
+<link rel="stylesheet" href="style.css">
+</head>
+<body class="guide">
+<header><div class="c">
+<a class="logo" href="index.html"><img src="img/icone.png" alt="">AgriPilot Pro</a>
+<nav aria-label="Sections"><a href="index.html#atouts">Atouts</a><a href="index.html#video">Vidéo</a><a href="guide.html" aria-current="page">Guide</a><a href="index.html#assistance">Assistance</a></nav>
+<a class="bt p" href="index.html#telecharger">Télécharger</a>
+</div></header>
+<main class="c gd">
+<aside><details class="som" open><summary>Sommaire</summary>
+<ol>
+<li><a href="#premiers-pas">Premiers pas</a></li><li><a href="#reperes">Se repérer</a></li><li><a href="#tableau">Tableau de bord</a></li><li><a href="#rapports">Rapports</a></li><li><a href="#parcelles">Parcelles et terres</a></li><li><a href="#cultures">Cultures et travaux</a></li><li><a href="#carte">Carte et météo</a></li><li><a href="#recoltes">Récoltes</a></li><li><a href="#ventes">Ventes</a></li><li><a href="#stocks">Stocks et achats</a></li><li><a href="#finances">Finances et budgets</a></li><li><a href="#equipe">Main-d'œuvre et paie</a></li><li><a href="#bibliotheque">Bibliothèque</a></li><li><a href="#telephone">Téléphone Android</a></li><li><a href="#comptes">Comptes, droits et sécurité</a></li><li><a href="#reglages">Réglages</a></li><li><a href="#sauvegardes">Sauvegardes</a></li><li><a href="#depannage">En cas de problème</a></li>
+</ol></details></aside>
+<article>
+<h1>Le guide d'AgriPilot Pro</h1>
+<p class="intro">Chaque écran de la version 1.15.0, ce qu'il fait et comment s'en servir. Les chiffres des captures viennent de la ferme de démonstration.</p>
+
+<section id="premiers-pas"><h2>Premiers pas</h2>
+<p>Comptez quelques minutes entre l'installation et votre première vente.</p>
+<ol class="pas">
+<li><b>Installez le logiciel.</b> Ouvrez le fichier téléchargé. Si Windows affiche « Windows a protégé votre ordinateur », cliquez sur « Informations complémentaires », puis « Exécuter quand même ».</li>
+<li><b>Créez le compte administrateur.</b> Le mot de passe compte au moins 8 caractères, avec des lettres et des chiffres.</li>
+<li><b>Créez votre code de récupération</b> dans Paramètres, onglet Mon compte et langue. Imprimez-le et rangez-le sous clé : il permet de choisir un nouveau mot de passe si vous oubliez le vôtre.</li>
+<li><b>Choisissez un profil</b> : Essentiel, Avancé ou Entreprise. Il décide des écrans affichés, et vous en changez quand vous voulez.</li>
+<li><b>Remplissez l'identité de la ferme</b> dans Paramètres, onglet Exploitation : nom, adresse, logo et monnaie. Ces informations apparaissent sur vos documents.</li>
+</ol>
+<div class="astuce"><b>Pour vous entraîner</b> Paramètres, onglet Démonstration, charge une ferme fictive complète. C'est possible seulement tant que votre base est vide : faites-le avant de saisir vos vraies données.</div>
+<figure><img src="img/guide/connexion.webp" width="1366" height="860" loading="lazy" alt="Écran de connexion avec le choix du français, de l'anglais ou de l'arabe"><figcaption>La langue se choisit dès l'écran de connexion.</figcaption></figure>
+</section>
+
+<section id="reperes"><h2>Se repérer</h2>
+<p>Le menu de gauche donne accès à tous les écrans. En haut, quatre outils restent toujours à portée.</p>
+<dl class="def">
+<dt>La recherche (Ctrl + K)</dt><dd>Tapez le nom d'un écran ou d'une action et validez, sans passer par le menu.</dd>
+<dt>Récolte, Dépense, Nouvelle vente</dt><dd>Les trois saisies les plus fréquentes, depuis n'importe quel écran.</dd>
+<dt>La cloche</dt><dd>La liste des alertes : stock bas, péremption, travaux en retard, factures échues. Un clic mène à l'écran concerné.</dd>
+<dt>Le thème</dt><dd>Clair, sombre ou Pro Max.</dd>
+</dl>
+<h3>Dans chaque tableau</h3>
+<ul><li>Le champ « Rechercher » filtre les lignes, et un clic sur un titre de colonne les trie.</li><li>Les boutons PDF, Excel et CSV sortent la liste, recherche comprise.</li><li>Avant toute impression, un aperçu s'ouvre. De là, vous imprimez, enregistrez, ou préparez un e-mail ou un message WhatsApp. Le PDF est copié : collez-le dans le message avec Ctrl + V.</li></ul>
+</section>
+
+<section id="tableau"><h2>Tableau de bord</h2>
+<p>La situation de la ferme en douze chiffres : surface, cultures, alertes, trésorerie, revenus et dépenses du mois, marge, stock, équipe et travaux à venir.</p>
+<figure><img src="img/guide/tableau.webp" width="1366" height="790" loading="lazy" alt="Tableau de bord avec douze indicateurs et le graphique des recettes et dépenses"><figcaption>Les graphiques se trouvent sous les indicateurs.</figcaption></figure>
+<dl class="def"><dt>Vue d'ensemble</dt><dd>Recettes et dépenses sur douze mois, cultures en place.</dd><dt>En cercles</dt><dd>Types de sol, cultures, état des parcelles, dépenses et stock sous forme de cercles.</dd><dt>Finances</dt><dd>Dépenses par catégorie et ancienneté de ce que vos clients vous doivent.</dd><dt>Exploitation</dt><dd>Rendement par hectare et articles qui pèsent le plus dans le stock.</dd></dl>
+</section>
+
+<section id="rapports"><h2>Rapports</h2>
+<p>Le rapport du jour, de la semaine ou du mois se remplit avec ce que vous avez déjà saisi : travaux, récoltes, ventes, argent reçu et dépensé, main-d'œuvre et stock.</p>
+<ol class="pas"><li>Choisissez Jour, Semaine ou Mois, puis la date.</li><li>Complétez les trois cases : observations, difficultés rencontrées, à faire ensuite. Elles s'enregistrent seules.</li><li>Cliquez sur « Aperçu PDF » pour imprimer ou envoyer.</li></ol>
+<figure><img src="img/guide/rapports.webp" width="1366" height="790" loading="lazy" alt="Rapport du mois de décembre avec ses indicateurs et les cases de commentaires"><figcaption>Chaque chiffre est comparé à la période précédente.</figcaption></figure>
+<p>Chacun ne voit que ce que ses droits permettent : un technicien n'y trouve pas les montants réservés au gérant et au comptable.</p>
+</section>
+
+<section id="parcelles"><h2>Parcelles et terres</h2>
+<h3>Créer une parcelle et la mesurer</h3>
+<ol class="pas"><li>Dans Parcelles & cultures, cliquez sur « Ajouter » : code, nom, superficie, sol et irrigation.</li><li>Sur la ligne de la parcelle, ouvrez « Plan, superficie et vue 3D ».</li><li>Tracez le contour à la souris, saisissez les coordonnées des bornes, ou importez un fichier KML, KMZ, shapefile, GeoJSON ou GPX.</li><li>La superficie, le périmètre et la longueur de chaque côté se calculent. Vous pouvez reprendre cette mesure dans la fiche.</li></ol>
+<figure><img src="img/plan-2d.webp" width="1160" height="936" loading="lazy" alt="Plan coté d'une parcelle avec ses bornes numérotées"><figcaption>Le plan coté s'imprime en PDF, avec le tableau des bornes.</figcaption></figure>
+<p>Les superficies se saisissent en m², ares, hectares ou km². Le logiciel signale deux parcelles placées au même endroit ou des contours qui se recouvrent, et refuse un point situé hors de Guinée.</p>
+<h3>Voir la parcelle en 3D</h3>
+<p>Déplacez le curseur de date, ou cliquez sur « Voir le cycle » : la culture lève, pousse, mûrit, puis est récoltée. Le bouton appareil photo enregistre l'image. Le relief réel demande Internet la première fois, puis reste disponible hors ligne.</p>
+<figure><img src="img/plan-3d.webp" width="1152" height="862" loading="lazy" alt="Vue 3D d'une rizière"><figcaption>La même parcelle en trois dimensions.</figcaption></figure>
+<h3>Aller plus loin</h3>
+<dl class="def"><dt>Sous-blocs</dt><dd>Divisez une parcelle en planches, vergers, bâtiments, points d'eau ou pistes, chacun avec sa surface et sa culture. Un fichier KML peut les créer d'un coup.</dd><dt>Types de sol</dt><dd>Décrivez un sol mélangé avec des parts qui totalisent 100 %, puis la texture, le pH, l'humidité et la fertilité.</dd><dt>Sous-sol</dt><dd>Couches, profondeurs, volumes et tonnages d'une zone, et ce qui en est réservé à chaque projet.</dd><dt>Foncier</dt><dd>Propriétaire, titre, bornage, litige et valeur, avec les fichiers de preuve. Les baux et loyers s'y suivent aussi : un loyer payé crée la dépense, un loyer reçu entre en trésorerie.</dd><dt>Exporter</dt><dd>KML et KMZ pour Google Earth, shapefile pour ArcGIS, GeoJSON pour les autres logiciels de cartographie.</dd></dl>
+<figure><img src="img/guide/sols.webp" width="1366" height="790" loading="lazy" alt="Types de sol de chaque parcelle avec leur composition"><figcaption>La composition du sol, parcelle par parcelle.</figcaption></figure>
+</section>
+
+<section id="cultures"><h2>Cultures et travaux</h2>
+<p>Trois notions suffisent : la campagne est la saison, le cycle est une culture sur une parcelle pendant cette saison, l'intervention est un travail à faire sur ce cycle.</p>
+<ol class="pas"><li>Dans Campagnes, créez la saison avec ses dates.</li><li>Dans Cycles, ajoutez la culture : parcelle, variété, surface, date de semis. La date de récolte prévue suit la durée de la variété.</li><li>Dans Interventions, planifiez arrosages, traitements et sarclages, puis marquez-les faits.</li><li>Dans Journal, notez la météo, une observation ou un incident.</li></ol>
+<figure><img src="img/guide/gantt.webp" width="1366" height="610" loading="lazy" alt="Diagramme de Gantt : cycles et interventions sur six mois"><figcaption>Le diagramme de Gantt montre en rouge les travaux en retard.</figcaption></figure>
+<div class="astuce"><b>Fin de saison</b> Clôturez la campagne quand tout est saisi : elle est alors verrouillée et le coût des récoltes ne bouge plus.</div>
+</section>
+
+<section id="carte"><h2>Carte et météo</h2>
+<p>Vos parcelles placées sur une carte, avec la météo de chacune. Il faut Internet pour les fonds de carte et la météo ; les dernières données restent visibles hors ligne.</p>
+<ul><li>Cliquez sur une parcelle pour ouvrir sa fiche : surfaces, culture, travaux, récoltes et foncier.</li><li>Dans le panneau Calques, cochez parcelles, sous-blocs, types de sol, relief ou vos fichiers importés.</li><li>« Mesurer » donne une distance ou une surface, « PDF » imprime la carte.</li><li>La météo montre les prévisions sur 7 jours et des conseils : arrosage, pluie ou vent avant un traitement, orage, chaleur.</li></ul>
+</section>
+
+<section id="recoltes"><h2>Récoltes</h2>
+<ol class="pas"><li>Cliquez sur « Récolte » en haut de l'écran.</li><li>Indiquez la culture, la quantité, l'unité, les pertes et la qualité.</li><li>Enregistrez : la quantité nette entre en stock, à son coût de revient.</li></ol>
+<figure><img src="img/guide/recoltes.webp" width="1366" height="620" loading="lazy" alt="Liste des récoltes avec quantité brute, pertes et quantité nette"><figcaption>Brut, pertes et net, récolte par récolte.</figcaption></figure>
+</section>
+
+<section id="ventes"><h2>Ventes</h2>
+<h3>Vendre au comptoir</h3>
+<ol class="pas"><li>Cliquez sur « Nouvelle vente » et touchez les produits.</li><li>Saisissez les quantités. Le bon prix est proposé, et vous pouvez le modifier.</li><li>Choisissez le mode de paiement. En espèces, tapez le montant reçu pour voir la monnaie à rendre.</li><li>Cliquez sur « Encaisser ». La facture, la sortie de stock et le paiement s'enregistrent ensemble.</li><li>Imprimez le reçu, en ticket de 80 mm ou en format A5.</li></ol>
+<figure><img src="img/vente-rapide.webp" width="1366" height="790" loading="lazy" alt="Vente rapide avec deux produits et le total à payer"><figcaption>La vente rapide.</figcaption></figure>
+<h3>Vendre à crédit ou sur commande</h3>
+<ol class="pas"><li>Préparez un devis, puis transformez-le en commande ou en facture.</li><li>Une commande réserve la marchandise sans la sortir du stock. Une alerte rappelle la date de livraison.</li><li>À l'émission de la facture, le logiciel propose la sortie de stock. Le bon de livraison s'imprime depuis la facture.</li><li>Enregistrez chaque paiement, même partiel : le reste à payer se met à jour.</li></ol>
+<h3>La facture et ses langues</h3>
+<p>Ouvrez l'aperçu d'une facture, puis choisissez français, anglais, arabe ou chinois. Les montants et le numéro ne changent pas, et les noms d'articles restent tels que vous les avez saisis.</p>
+<figure><img src="img/facture-chinois.webp" width="1150" height="720" loading="lazy" alt="Aperçu d'une facture en chinois"><figcaption>La même facture pour un acheteur chinois.</figcaption></figure>
+<p>Une facture émise est figée. L'original est gardé, et les exemplaires suivants portent « DUPLICATA ». Le bouton « Vérifier un document » contrôle un papier grâce à son code. Ce code sert à reconnaître vos documents, ce n'est pas une certification fiscale.</p>
+<h3>Corriger une facture</h3>
+<p>Une facture livrée ou payée ne s'annule plus. Faites un avoir : marchandise rendue, perdue, jamais livrée, ou remise. Si le client avait payé, le remboursement s'enregistre au même endroit.</p>
+<h3>Suivre l'argent et les clients</h3>
+<dl class="def"><dt>Vue d'ensemble</dt><dd>Chiffre d'affaires, encaissé, reste à encaisser, meilleurs produits et clients, et ce qui est à faire.</dd><dt>Semaine</dt><dd>Les ventes du lundi au dimanche, comparées à la semaine d'avant, avec un bilan à imprimer.</dd><dt>Impayés et relances</dt><dd>Qui doit combien et depuis quand. Envoyez le relevé de compte, notez l'appel et la promesse de paiement.</dd><dt>Encaissements</dt><dd>Tous les paiements reçus, avec réimpression des reçus.</dd><dt>Clients et tarifs</dt><dd>Remise habituelle, plafond de crédit, délai de paiement, prix par client, par quantité ou par période.</dd><dt>Objectifs</dt><dd>Fixez l'objectif de l'année et suivez-le mois par mois.</dd><dt>Marges</dt><dd>Ce qui reste après le coût de la marchandise. Visible seulement avec le droit Finances, jamais sur un document remis au client.</dd></dl>
+<figure><img src="img/guide/impayes.webp" width="1366" height="790" loading="lazy" alt="Impayés classés par ancienneté et clients à relancer"><figcaption>Les clients à relancer apparaissent en rouge.</figcaption></figure>
+</section>
+
+<section id="stocks"><h2>Stocks et achats</h2>
+<p>Semences, engrais, produits de traitement, carburant, emballages et récoltes se suivent au même endroit, par lot.</p>
+<h3>Faire entrer de la marchandise</h3>
+<ol class="pas"><li>Avec une facture : onglet Achats, « Nouvel achat ». Saisissez les articles, puis les frais de transport, de douane ou de manutention.</li><li>Les frais se partagent selon la valeur ou la quantité. Votre stock vaut alors ce qu'il a réellement coûté.</li><li>Des frais arrivent plus tard ? Ajoutez-les à l'achat déjà enregistré.</li><li>Sans facture : « Entrée rapide sans facture ».</li></ol>
+<h3>Faire sortir de la marchandise</h3>
+<p>« Sortie / perte » envoie un intrant vers une parcelle et ajoute son coût à la culture. Pour un produit périmé, abîmé ou volé, choisissez la perte. « Retour de parcelle » reprend ce qui n'a pas servi. Le logiciel sort d'abord les lots qui périment en premier.</p>
+<figure><img src="img/guide/stock.webp" width="1366" height="790" loading="lazy" alt="État du stock avec quantités, seuils, valeur et date de péremption"><figcaption>L'état du stock, avec le seuil d'alerte de chaque article.</figcaption></figure>
+<p>La fiche d'un lot raconte son histoire : d'où il vient, vers quelles parcelles ou quels clients il est parti. Le catalogue garde le seuil d'alerte et l'historique des prix de vente.</p>
+</section>
+
+<section id="finances"><h2>Finances et budgets</h2>
+<p>L'écran sépare deux questions. « Budget et dépenses » dit ce qui est prévu, commandé et dépensé. « Trésorerie » dit l'argent réellement reçu, payé et disponible.</p>
+<h3>Enregistrer une dépense</h3>
+<p>Cliquez sur « Dépense » en haut de l'écran : catégorie, montant, parcelle ou culture, et compte de paiement. Sans parcelle, la dépense est une charge commune, répartie selon les surfaces. Payée plus tard, elle rejoint les dettes fournisseurs avec son échéance.</p>
+<h3>Suivre le budget d'un projet</h3>
+<ol class="pas"><li>Créez le projet avec ses dates et son responsable.</li><li>Ajoutez les lignes du budget. Le montant initial ne change plus dès que la ligne est utilisée.</li><li>Engagez les commandes et contrats. Une commande qui dépasse le disponible est refusée.</li><li>Si le prévu change, révisez la ligne avec le motif : l'historique est conservé.</li></ol>
+<figure><img src="img/guide/budgets.webp" width="1366" height="790" loading="lazy" alt="Deux projets avec leur budget révisé, engagé, investi et disponible"><figcaption>Le trait noir indique le temps écoulé : comparez-le à l'argent investi.</figcaption></figure>
+<dl class="def"><dt>Bilans et rentabilité</dt><dd>Le résultat par campagne, parcelle et culture, avec le coût de revient au kilo et à l'hectare.</dd><dt>Caisse et banque</dt><dd>Le journal de chaque compte : caisse, banque, mobile money. Apports, retraits et virements entre comptes.</dd><dt>Flux réels</dt><dd>Encaissements et décaissements mois par mois.</dd><dt>Dettes fournisseurs</dt><dd>Ce que vous devez, à qui et pour quand.</dd></dl>
+<figure><img src="img/guide/bilans.webp" width="1366" height="790" loading="lazy" alt="Compte de résultat de la saison, avec le détail par parcelle"><figcaption>Le bilan d'une saison et le résultat de chaque parcelle.</figcaption></figure>
+</section>
+
+<section id="equipe"><h2>Main-d'œuvre et paie</h2>
+<ol class="pas"><li>Ajoutez les employés : poste, contrat et mode de rémunération, au jour, au mois ou à la tâche.</li><li>Chaque jour, cliquez sur « Pointer l'équipe » : présent, demi-journée ou absent, avec la parcelle du jour. Le coût va directement sur la culture.</li><li>En fin de mois, créez la période de paie, puis « Calculer ». Ajoutez primes et retenues si besoin.</li><li>Validez, payez les salaires et imprimez les fiches de paie.</li></ol>
+<figure><img src="img/guide/paie.webp" width="1366" height="790" loading="lazy" alt="Paie de décembre : jours, base, avances et net à payer de chaque employé"><figcaption>Les avances accordées sont déduites du net à payer.</figcaption></figure>
+</section>
+
+<section id="bibliotheque"><h2>Bibliothèque</h2>
+<p>Contrats, titres fonciers, reçus, analyses et courriers, classés par catégorie. « Ajouter un fichier » range un document existant. « Numériser » prend les pages d'un scanner ou des photos et en fait un seul PDF.</p>
+<ul><li>La recherche porte sur le titre, la référence et les mots clés, pas sur le texte des pages scannées.</li><li>Les originaux de vos factures et avoirs s'y rangent seuls.</li><li>Les fiches de paie ne sont visibles que par les personnes autorisées.</li></ul>
+</section>
+
+<section id="telephone"><h2>Téléphone Android</h2>
+<p>AgriPilot Terrain note au champ les récoltes, les présences et les observations, sans réseau. De retour à la ferme, il envoie tout au PC par le Wi-Fi.</p>
+<div class="tels"><img src="img/mobile-accueil.webp" width="412" height="760" loading="lazy" alt="Accueil d'AgriPilot Terrain"><img src="img/mobile-recolte.webp" width="412" height="760" loading="lazy" alt="Saisie d'une récolte sur le téléphone"></div>
+<h3>Relier un téléphone</h3>
+<ol class="pas"><li>Mettez le téléphone et le PC sur le même Wi-Fi.</li><li>Sur le PC : Centre de contrôle, Radar d'appairage. Donnez un nom au téléphone et cliquez sur « Afficher le QR code ». Il est valable 5 minutes.</li><li>Sur le téléphone, scannez le code.</li><li>Comparez les six chiffres. S'ils sont identiques sur les deux écrans, acceptez des deux côtés.</li></ol>
+<h3>Au quotidien</h3>
+<p>Saisissez au champ, puis touchez « Synchroniser avec le PC » à la ferme, avec AgriPilot Pro ouvert. L'écran « Mes saisies » montre ce qui est parti et ce qui attend encore.</p>
+</section>
+
+<section id="comptes"><h2>Comptes, droits et sécurité</h2>
+<p>Donnez un compte à chaque personne, dans Paramètres, onglet Utilisateurs. Son rôle décide de ce qu'elle voit et de ce qu'elle peut faire.</p>
+<div class="tab"><table><thead><tr><th>Peut</th><th>Administrateur</th><th>Gérant</th><th>Technicien</th><th>Comptable</th></tr></thead><tbody>
+<tr><th>Modifier parcelles et travaux, noter les récoltes</th><td>Oui</td><td>Oui</td><td>Oui</td><td>Non</td></tr>
+<tr><th>Gérer les articles et les entrées de stock</th><td>Oui</td><td>Oui</td><td>Non</td><td>Non</td></tr>
+<tr><th>Vendre et encaisser</th><td>Oui</td><td>Oui</td><td>Non</td><td>Oui</td></tr>
+<tr><th>Voir et saisir les finances</th><td>Oui</td><td>Oui</td><td>Non</td><td>Oui</td></tr>
+<tr><th>Pointer l'équipe</th><td>Oui</td><td>Oui</td><td>Oui</td><td>Non</td></tr>
+<tr><th>Calculer et payer les salaires</th><td>Oui</td><td>Oui</td><td>Non</td><td>Oui</td></tr>
+<tr><th>Apposer cachet et signature</th><td>Oui</td><td>Oui</td><td>Non</td><td>Non</td></tr>
+<tr><th>Gérer les utilisateurs et les paramètres</th><td>Oui</td><td>Non</td><td>Non</td><td>Non</td></tr>
+<tr><th>Restaurer une sauvegarde</th><td>Oui</td><td>Non</td><td>Non</td><td>Non</td></tr>
+</tbody></table></div>
+<p>Après 5 erreurs de mot de passe, le compte est bloqué 15 minutes. Le Centre de contrôle liste les points de sécurité à vérifier, les téléphones reliés et le journal des connexions. Il permet aussi de verrouiller la session après un temps sans activité. Le Journal d'audit, dans Paramètres, garde la trace de chaque opération : qui, quoi et quand.</p>
+</section>
+
+<section id="reglages"><h2>Réglages</h2>
+<dl class="def"><dt>Documents officiels</dt><dd>Modèle de facture (sobre, classique ou détaillé), cachet, signature, conditions de paiement, banque et mobile money.</dd><dt>Profil et modules</dt><dd>Affichez ou masquez un module. Masquer n'efface aucune donnée.</dd><dt>Devises</dt><dd>GNF, XOF, EUR et USD, avec vos taux de change.</dd><dt>Langue</dt><dd>Français, anglais ou arabe pour les écrans, et une autre langue pour les documents si vous le souhaitez.</dd><dt>Mises à jour et Internet</dt><dd>Recherche automatique des nouvelles versions, ou installation depuis un fichier, sans Internet. Une sauvegarde est faite juste avant.</dd></dl>
+<figure><img src="img/guide/documents.webp" width="1366" height="790" loading="lazy" alt="Réglages des documents officiels : modèle, signataire, cachet et signature"><figcaption>Cachet et signature : une simple photo suffit.</figcaption></figure>
+</section>
+
+<section id="sauvegardes"><h2>Sauvegardes</h2>
+<p>Une copie automatique est faite au démarrage, toutes les 24 heures et à la fermeture. Les 30 dernières sont gardées. Mais elles sont sur le même PC : en cas de vol ou de panne, elles disparaissent avec lui.</p>
+<ol class="pas"><li>Chaque semaine, branchez une clé USB et cliquez sur « Copier vers une clé USB » dans Paramètres, onglet Sauvegardes. Cette copie contient aussi vos documents.</li><li>Rangez la clé dans un autre bâtiment.</li><li>Si vous avez Internet, activez la sauvegarde en ligne vers Google Drive, OneDrive ou iCloud Drive. Elle est chiffrée avec une phrase secrète que vous seul connaissez.</li></ol>
+<div class="astuce attention"><b>Gardez la phrase secrète</b> Sans elle, personne ne peut relire vos sauvegardes en ligne. Notez-la sur papier. La sauvegarde en ligne contient la base, pas les fichiers de la bibliothèque : pour eux, utilisez la clé USB.</div>
+<p>Pour revenir en arrière, « Restaurer depuis un fichier » vérifie la copie, met l'état actuel de côté, puis redémarre le logiciel.</p>
+<figure><img src="img/guide/sauvegardes.webp" width="1366" height="690" loading="lazy" alt="Écran des sauvegardes avec la copie vers une clé USB et la restauration"><figcaption>Tout se fait depuis un seul écran.</figcaption></figure>
+</section>
+
+<section id="depannage"><h2>En cas de problème</h2>
+<details><summary>J'ai oublié mon mot de passe</summary><p>Cliquez sur « Mot de passe oublié ? » et saisissez votre code de récupération. Pour un autre compte, l'administrateur choisit un nouveau mot de passe dans Paramètres, onglet Utilisateurs.</p></details>
+<details><summary>Le téléphone ne trouve pas le PC</summary><p>Vérifiez que les deux sont sur le même Wi-Fi, qu'AgriPilot Pro est ouvert et que la réception est activée dans le Centre de contrôle, onglet Réglages avancés. Si Windows demande une autorisation réseau, acceptez-la pour les réseaux privés.</p></details>
+<details><summary>La carte reste grise</summary><p>Les fonds de carte demandent Internet la première fois. Ensuite, les zones déjà vues restent visibles hors ligne.</p></details>
+<details><summary>Le logiciel refuse une vente</summary><p>La quantité demandée dépasse le stock, ou le montant reçu est trop faible. Le message affiché sous le produit précise lequel.</p></details>
+<details><summary>Un écran a disparu du menu</summary><p>Il est masqué par votre profil ou par vos droits. L'administrateur le réaffiche dans Paramètres, onglet Profil et modules.</p></details>
+<details><summary>Je ne peux pas annuler une facture</summary><p>Elle est déjà livrée ou payée. Faites un avoir depuis la facture.</p></details>
+</section>
+<section class="b aide" id="assistance"><div class="c"><h2>Une question ? Écrivez-nous</h2>
+<p class="intro">Décrivez l'écran concerné et joignez une photo ou une capture : la réponse sera plus rapide.</p>
+<ul class="moyens"><li><h3>WhatsApp</h3><p>+224 612 72 73 10</p><a class="bt p" href="https://wa.me/224612727310?text=Bonjour%2C%20j'ai%20besoin%20d'aide%20avec%20AgriPilot%20Pro." target="_blank" rel="noopener">Écrire sur WhatsApp</a></li><li><h3>E-mail</h3><p>amadoutassiroud628@gmail.com</p><a class="bt s" href="mailto:amadoutassiroud628@gmail.com">Écrire un e-mail</a></li><li><h3>Adresse</h3><p>Yomboya, 400 bâtiments, Boké, Guinée</p></li></ul></div></section>
+</article></main>
+<footer class="b" style="padding-block:36px"><div class="c"><span>AgriPilot Pro, logiciel de gestion agricole</span><span><a href="#assistance">Assistance</a></span><span><a href="index.html">Retour au site</a></span></div></footer>
+<script>if(matchMedia('(max-width:980px)').matches)document.querySelector('.som').open=false;document.querySelector('.som').addEventListener('click',e=>{if(e.target.tagName==='A'&&matchMedia('(max-width:980px)').matches)e.currentTarget.open=false});addEventListener('beforeprint',()=>document.querySelectorAll('details').forEach(d=>d.open=true))</script>
+</body></html>

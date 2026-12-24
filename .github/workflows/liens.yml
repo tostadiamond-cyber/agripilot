@@ -1,0 +1,30 @@
+# Vérifie les téléchargements : après chaque publication, puis chaque lundi.
+# Télécharge les deux fichiers par les mêmes adresses que le site et compare leurs sommes de contrôle.
+name: Contrôle des liens
+on:
+  release:
+    types: [released]
+  schedule:
+    - cron: '0 6 * * 1'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  liens:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v6
+      - name: Télécharger et comparer
+        run: |
+          BASE="https://github.com/$GITHUB_REPOSITORY/releases/latest/download"
+          for f in AgriPilot-Pro-Setup.exe AgriPilot-Terrain.apk SHA-256.txt; do
+            curl -fsSL --retry 5 --retry-all-errors -o "$f" "$BASE/$f"
+          done
+          grep -E ' \*?AgriPilot-(Pro-Setup\.exe|Terrain\.apk)$' SHA-256.txt > attendu.txt
+          test "$(wc -l < attendu.txt)" = 2
+          sha256sum -c attendu.txt
+      - name: Le site vise bien ces adresses
+        run: |
+          grep -q "$GITHUB_REPOSITORY/releases/latest/download/AgriPilot-Pro-Setup.exe" docs/index.html
+          grep -q "$GITHUB_REPOSITORY/releases/latest/download/AgriPilot-Terrain.apk" docs/index.html
+          curl -fsSL "https://${GITHUB_REPOSITORY_OWNER,,}.github.io/${GITHUB_REPOSITORY#*/}/" | grep -q 'AgriPilot Pro'
