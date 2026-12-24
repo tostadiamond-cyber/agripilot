@@ -25,8 +25,8 @@ ${moyens.length ? `<ul class="moyens">${moyens.join('')}</ul>` : '<p class="ferm
 const valeurs = {
   ASSISTANCE: assistance,
   SITE: base ? `https://${compte.toLowerCase()}.github.io/${nom}/` : '',
-  WINDOWS: fichier('AgriPilot-Pro-Setup.exe'),
-  ANDROID: fichier('AgriPilot-Terrain.apk'),
+  WINDOWS: fichier(`AgriPilot-Pro-Setup-${c.versionPc}.exe`),
+  ANDROID: fichier(`AgriPilot-Terrain-${c.versionMobile}.apk`),
   NOTE: base ? `Version ${html(c.versionPc)} pour Windows, ${html(c.versionMobile)} pour Android` : 'Aperçu du site : le téléchargement ouvrira à la publication.',
   FERME: base ? '' : '<p class="ferme">Aperçu du site : les boutons seront actifs à la publication.</p>',
   VERSION_PC: html(c.versionPc), VERSION_MOBILE: html(c.versionMobile),

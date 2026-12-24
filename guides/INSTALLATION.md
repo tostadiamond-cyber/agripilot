@@ -2,7 +2,7 @@
 
 ## Sur le PC (Windows 10 ou 11, 64 bits)
 
-1. Ouvrez `AgriPilot-Pro-Setup.exe`.
+1. Ouvrez le fichier `AgriPilot-Pro-Setup` téléchargé.
 2. Si Windows affiche « Windows a protégé votre ordinateur », cliquez sur « Informations complémentaires », puis
    « Exécuter quand même ». Le logiciel n'a pas encore de signature numérique payante.
 3. Choisissez le dossier, puis lancez AgriPilot Pro depuis le Bureau.
@@ -14,7 +14,7 @@ Pour découvrir le logiciel, chargez la ferme fictive dans Paramètres › Démo
 
 ## Sur le téléphone (Android 8 ou plus récent)
 
-1. Ouvrez `AgriPilot-Terrain.apk` et autorisez l'installation si Android le demande.
+1. Ouvrez le fichier `AgriPilot-Terrain` téléchargé et autorisez l'installation si Android le demande.
 2. Reliez le téléphone au même Wi-Fi que le PC.
 3. Sur le PC, ouvrez Centre de contrôle › Radar d'appairage et affichez le QR code.
 4. Scannez-le, puis vérifiez que les six chiffres sont identiques sur les deux écrans.
