@@ -25,7 +25,7 @@ jobs:
       - name: Télécharger et comparer
         run: |
           for f in "$PC" "$MOBILE" SHA-256.txt; do
-            curl -fsSL --retry 5 --retry-all-errors -o "$f" "$BASE/$f"
+            curl -fsSL --retry 20 --retry-delay 30 --retry-all-errors -o "$f" "$BASE/$f"
           done
           grep -F -e "  $PC" -e "  $MOBILE" SHA-256.txt > attendu.txt
           test "$(wc -l < attendu.txt)" = 2
