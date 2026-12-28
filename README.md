@@ -18,7 +18,9 @@ Pour vous guider : [installer AgriPilot](guides/INSTALLATION.md).
 
 Le site de présentation (`docs/`), les guides et les versions à télécharger. Le code du logiciel n'est pas public.
 
-Pour modifier le site : changez `modele/index.html` ou `site.json`, puis lancez `node outils/construire-site.mjs`. À chaque nouvelle version, changez `versionPc` ou `versionMobile` : les noms des fichiers à télécharger les reprennent.
+Pour modifier le site : changez une page de `modele/` ou `site.json`, puis lancez `node outils/construire-site.mjs`. À chaque nouvelle version, changez `versionPc` ou `versionMobile` : les noms des fichiers à télécharger les reprennent.
+
+Les mentions légales reprennent `editeur` et `assistance` de `site.json`. Quand la confidentialité, les mentions légales ou les conditions changent, mettez aussi `dateLegale` à jour.
 
 ## Droits
 
